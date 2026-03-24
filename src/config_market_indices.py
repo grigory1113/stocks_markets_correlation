@@ -4,8 +4,6 @@ class MarketIndicesConfig:
     """
     Конфигурация для эксперимента по анализу попарных корреляций фондовых индексов.
     """
-    # Список индексов (будет определён автоматически по файлам)
-    INDICES = []  # Например, ['Bovespa', 'EuroStoxx50', 'IMOEX', 'MSCI_EM', 'SP500']
 
     # Параметры загрузки данных
     DATA_FOLDER = 'data'
@@ -28,7 +26,7 @@ class MarketIndicesConfig:
     ROLLING_WINDOW = 36                       # 3 года для месячных данных
 
     # Параметры MCMC для TVP-модели
-    MCMC_ITERATIONS = 2000
+    MCMC_ITERATIONS = 20
     BURN_IN_RATIO = 0.9
 
     # Априорные распределения (оставлены как в оригинале)

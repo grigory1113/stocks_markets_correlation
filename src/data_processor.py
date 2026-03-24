@@ -192,7 +192,5 @@ class DataProcessor:
         
         if df_combined is None or df_combined.empty:
             raise ValueError("Не удалось загрузить данные ни по одному индексу.")
-        print(df_combined.head(10))
-
         
         return df_combined
