@@ -26,7 +26,7 @@ class MarketIndicesConfig:
     ROLLING_WINDOW = 36                       # 3 года для месячных данных
 
     # Параметры MCMC для TVP-модели
-    MCMC_ITERATIONS = 20
+    MCMC_ITERATIONS = 2000
     BURN_IN_RATIO = 0.9
 
     # Априорные распределения (оставлены как в оригинале)
